@@ -5848,7 +5848,6 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||0thworld.com^
 ||0tkwnl1cw.com^
 ||0to1code.com^
-||0torrent.com^
 ||0toy.com^
 ||0tqxca0k35.com^
 ||0tutor.com^
@@ -77691,7 +77690,6 @@ zznews.cn##.ad:not([style="margin-top:0px;padding-top:0px;"]),.ad1000-60
 ||counter.mgronline.com^
 ||counter.mirohost.net^
 ||counter.mojgorod.ru^
-||counter.monkeybanana3.com^
 ||counter.musicsweb.ir^
 ||counter.musictag.ir^
 ||counter.mycomputer.com^
